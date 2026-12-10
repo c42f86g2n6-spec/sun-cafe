@@ -1,0 +1,58 @@
+# Sun Cafe Website
+
+## Student Information
+- Student Name: Sulaiman Ali Abdullah Al-Adawani
+- Student ID: 260727
+- College: Global College of Engineering and Technology (GCET)
+- Module: Web Foundations (UFCFTN-30-0)
+- Assessment: Task 2 – Individual Website
+
+## Project Description
+Sun Cafe is a fictional coffee shop website that I developed as part of my Web Foundations Task 2. The website is based on my original design from Task 1. It provides information about the cafe, coffee products, menu and contact details.
+
+## Website Pages
+- index.html – Home Page
+- portfolio.html – Coffee Products
+- menu.html – Cafe Menu
+- about.html – About Us
+- contact.html – Contact Us
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- Visual Studio Code
+- GitHub Pages
+
+## Website Features
+- Five linked HTML pages.
+- Consistent navigation and design.
+- Responsive layout for different screen sizes.
+- Contact form with HTML5 validation.
+- Interactive JavaScript function.
+- Internal and external links.
+- Shared external CSS file.
+
+## How to Open the Website
+1. Extract the ZIP file.
+2. Open the Sun Cafe project folder.
+3. Open index.html using a web browser.
+4. Use the navigation menu to explore the website.
+
+The main starting page is index.html.
+
+## Website Hosting
+The website is hosted on GitHub Pages and can be accessed using the following link:
+
+https://c42f86g2n6-spec.github.io/sun-cafe/
+
+## Testing and Validation
+All five HTML pages and the CSS file were successfully checked using W3C validators. I also tested the navigation links, images, contact form, JavaScript function and responsive layout.
+
+The website was tested on a laptop and mobile phone.
+
+## Limitations
+The contact form includes input validation, but it does not send messages to an email address. This feature could be added in the future.
+
+## Conclusion
+This project helped me learn how to design, develop, test and publish a website using HTML, CSS and JavaScript.
